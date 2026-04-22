@@ -15,6 +15,10 @@ date-released: "2026-02-01"
 license: CC-BY-4.0
 repository-code: "https://github.com/craigbdavis/silas-framework"
 url: "https://github.com/craigbdavis/silas-framework"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.19687807
+    description: "Zenodo archive of SILAS v6.0.0"
 authors:
   - family-names: Davis
     given-names: Craig

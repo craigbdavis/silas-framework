@@ -2,6 +2,8 @@
 
 **Version 6.0 Consolidated** — February 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19687807.svg)](https://doi.org/10.5281/zenodo.19687807)
+
 SILAS is a two-tier hybrid analytical framework for high-stakes scientific and strategic decisions. It integrates statistical learning rigor, formal causal inference, LLM integrity assessment, grounding-before-generation protocols, genomics best practices, and a periodic review protocol into a single self-contained methodology.
 
 Version 6.0 consolidates all protocols from v5.4 through v5.10 into one authoritative document set.
@@ -94,9 +96,9 @@ See `LICENSE` at the repository root for the full legal text.
 
 ## Citation
 
-Davis CB. *SILAS: Systematic Integrated Logical Analytical System, v6.0.* Zenodo. 2026. DOI: [to be assigned]. https://github.com/craigbdavis/silas-framework
+Davis CB. *SILAS: Systematic Integrated Logical Analytical System, v6.0.* Zenodo. 2026. DOI: 10.5281/zenodo.19687807. https://github.com/craigbdavis/silas-framework
 
-Citation metadata in machine-readable form is provided in `CITATION.cff` at the repository root. The DOI will be populated here and in `CITATION.cff` once the v6.0.0 release is archived on Zenodo.
+Citation metadata in machine-readable form is provided in `CITATION.cff` at the repository root.
 
 ---
 
