@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use SILAS in published work, please cite it using this metadata."
+title: "SILAS: Systematic Integrated Logical Analytical System"
+abstract: >-
+  SILAS is a two-tier hybrid analytical framework for high-stakes scientific
+  and strategic decisions. Version 6.0 Consolidated integrates statistical
+  learning rigor, formal causal inference (Pearl Causal Hierarchy),
+  LLM integrity assessment, grounding-before-generation protocols, genomics
+  best practices, and a periodic review protocol. The framework comprises
+  a core document and three domain companions (Biomarker & Mechanism,
+  Model-Informed Drug Development, Real-Win-Worth It strategic analysis).
+type: software
+version: 6.0.0
+date-released: "2026-02-01"
+license: CC-BY-4.0
+repository-code: "https://github.com/craigbdavis/silas-framework"
+url: "https://github.com/craigbdavis/silas-framework"
+authors:
+  - family-names: Davis
+    given-names: Craig
+    name-particle: B.
+    orcid: "https://orcid.org/0000-0002-1703-451X"
+keywords:
+  - causal inference
+  - statistical learning
+  - biomarker discovery
+  - model-informed drug development
+  - LLM integrity
+  - retrieval-augmented generation
+  - analytical framework
+  - Pearl Causal Hierarchy
+  - reproducibility
+references:
+  - type: book
+    title: "Causal AI"
+    authors:
+      - family-names: Bareinboim
+        given-names: Elias
+    year: 2025
+    notes: "Version 0.27, October 2025."
+  - type: book
+    title: "Causal Inference: A Statistical Learning Approach"
+    authors:
+      - family-names: Wager
+        given-names: Stefan
+    year: 2024
+    publisher:
+      name: Stanford University
+  - type: book
+    title: "Modern Statistics for Modern Biology"
+    authors:
+      - family-names: Holmes
+        given-names: Susan
+      - family-names: Huber
+        given-names: Wolfgang
+    year: 2018
+    publisher:
+      name: Cambridge University Press
+  - type: book
+    title: "An Introduction to Statistical Learning with Applications in Python"
+    authors:
+      - family-names: James
+        given-names: Gareth
+      - family-names: Witten
+        given-names: Daniela
+      - family-names: Hastie
+        given-names: Trevor
+      - family-names: Tibshirani
+        given-names: Robert
+      - family-names: Taylor
+        given-names: Jonathan
+    year: 2023
+    publisher:
+      name: Springer
+    url: "https://www.statlearning.com"

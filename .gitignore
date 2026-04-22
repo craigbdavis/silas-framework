@@ -1,0 +1,16 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Office lockfiles (in case md files are ever opened in Word)
+~$*.docx
+~$*.xlsx
+~$*.pptx
